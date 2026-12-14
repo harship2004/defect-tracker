@@ -1,0 +1,6 @@
+# Copy this file to "application-local.properties" and fill in your own values.
+# application-local.properties is git-ignored, so your password stays on your computer.
+DT_DB_USER=dt_app
+DT_DB_PASSWORD=choose_a_password
+DT_PORT=8080
+# DT_DB_URL=jdbc:mysql://localhost:3306/defect_tracker?useSSL=false&allowPublicKeyRetrieval=true

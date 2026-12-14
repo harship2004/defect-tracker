@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defect Tracker &amp; Analyzer</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+    <h1>Defect Tracker &amp; Analyzer</h1>
+    <div class="project-picker">
+        <label for="projectSelect">Project</label>
+        <select id="projectSelect"></select>
+        <form id="projectForm" class="inline-form">
+            <input id="newProjectName" placeholder="New project name" maxlength="100" required>
+            <button type="submit">Add project</button>
+        </form>
+    </div>
+</header>
+
+<nav class="tabs">
+    <button class="tab active" data-tab="dashboard">Analyzer</button>
+    <button class="tab" data-tab="defects">Defects</button>
+</nav>
+
+<div id="message" class="message hidden"></div>
+
+<main>
+    <!-- ANALYZER -->
+    <section id="dashboard" class="panel active">
+        <div class="cards">
+            <div class="card"><span>Total defects</span><strong id="statTotal">–</strong></div>
+            <div class="card"><span>Open</span><strong id="statOpen">–</strong></div>
+            <div class="card"><span>Closed</span><strong id="statClosed">–</strong></div>
+            <div class="card"><span>Avg. days to resolve</span><strong id="statAvg">–</strong></div>
+            <div class="card warn"><span>High/Critical open for 7+ days</span><strong id="statStale">–</strong></div>
+        </div>
+
+        <div class="grid-3">
+            <div class="box"><h3>By status</h3><div id="barsStatus"></div></div>
+            <div class="box"><h3>By severity</h3><div id="barsSeverity"></div></div>
+            <div class="box"><h3>By priority</h3><div id="barsPriority"></div></div>
+        </div>
+
+        <div class="grid-2">
+            <div class="box">
+                <h3>Created vs. resolved (last 12 months)</h3>
+                <table>
+                    <thead><tr><th>Month</th><th>Created</th><th>Resolved</th></tr></thead>
+                    <tbody id="trendBody"></tbody>
+                </table>
+            </div>
+            <div class="box"><h3>Open defects by assignee</h3><div id="barsAssignee"></div></div>
+        </div>
+    </section>
+
+    <!-- DEFECTS -->
+    <section id="defects" class="panel">
+        <div class="toolbar">
+            <select id="filterStatus" aria-label="Filter by status"></select>
+            <select id="filterSeverity" aria-label="Filter by severity"></select>
+            <input id="filterText" placeholder="Search title or assignee" aria-label="Search">
+            <button id="newDefectBtn" class="primary" type="button">+ New defect</button>
+        </div>
+
+        <div class="table-wrap">
+            <table class="defect-table">
+                <thead>
+                <tr>
+                    <th>ID</th><th>Title</th><th>Severity</th><th>Priority</th>
+                    <th>Status</th><th>Assignee</th><th>Reported by</th><th>Created</th><th></th>
+                </tr>
+                </thead>
+                <tbody id="defectRows"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<dialog id="defectDialog">
+    <form id="defectForm" class="defect-form">
+        <h2 id="dialogTitle">New defect</h2>
+        <input type="hidden" id="f-id">
+
+        <label>Title *
+            <input id="f-title" maxlength="200" required>
+        </label>
+        <label>Description
+            <textarea id="f-description" rows="4" maxlength="5000"></textarea>
+        </label>
+
+        <div class="form-row">
+            <label>Project *
+                <select id="f-projectId" required></select>
+            </label>
+            <label>Assignee
+                <input id="f-assignee" maxlength="100">
+            </label>
+        </div>
+
+        <div class="form-row">
+            <label>Severity
+                <select id="f-severity"></select>
+            </label>
+            <label>Priority
+                <select id="f-priority"></select>
+            </label>
+            <label>Status
+                <select id="f-status"></select>
+            </label>
+        </div>
+
+        <label>Reported by
+            <input id="f-reportedBy" maxlength="100">
+        </label>
+
+        <div class="form-actions">
+            <button type="button" id="cancelDefect">Cancel</button>
+            <button type="submit" class="primary">Save</button>
+        </div>
+    </form>
+</dialog>
+
+<script src="/app.js"></script>
+</body>
+</html>
