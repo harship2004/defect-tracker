@@ -2,6 +2,8 @@
 
 A web-based defect (bug) tracker written in Java. It stores projects and defects in MySQL through JDBC, provides a JSON REST API, and includes an analyzer dashboard that summarises defect status, severity, priority, resolution time and monthly trends.
 
+![Analyzer dashboard with demo data](docs/screenshot.png)
+
 ## Features
 
 - **Projects**: group defects by application or module.
@@ -36,6 +38,7 @@ defect-tracker/
 ├── setup-database.ps1                  one-time database setup (Windows)
 ├── run.ps1                             build and run without Maven (Windows)
 ├── sql/sample-data.sql                 optional demo data
+├── docs/screenshot.png                 dashboard screenshot used in this README
 └── src/main/
     ├── java/com/defecttracker/
     │   ├── App.java                    entry point, HTTP server, static files
