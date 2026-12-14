@@ -1,4 +1,4 @@
-# One-time database setup for Defect Tracker (Windows PowerShell).
+# One-time database setup for Software Defect Tracker (Windows PowerShell).
 # Run from the project folder:
 #   powershell -ExecutionPolicy Bypass -File .\setup-database.ps1
 #

@@ -1,4 +1,4 @@
-# Builds and starts Defect Tracker without Maven or an IDE (Windows PowerShell).
+# Builds and starts Software Defect Tracker without Maven or an IDE (Windows PowerShell).
 # Needs only JDK 17+. Run from any folder:
 #   powershell -ExecutionPolicy Bypass -File "D:\defect-tracker\defect-tracker\run.ps1"
 # Stop the app with Ctrl+C.

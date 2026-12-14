@@ -1,6 +1,6 @@
-# Defect Tracker and Analyzer
+# Software Defect Tracker and Analyzer
 
-A web-based defect (bug) tracker written in Java. It stores projects and defects in MySQL through JDBC, provides a JSON REST API, and includes an analyzer dashboard that summarises defect status, severity, priority, resolution time and monthly trends.
+A web-based software defect (bug) tracker written in Java. It stores projects and defects in MySQL through JDBC, provides a JSON REST API, and includes an analyzer dashboard that summarises defect status, severity, priority, resolution time and monthly trends.
 
 ![Analyzer dashboard with demo data](docs/screenshot.png)
 
@@ -143,7 +143,7 @@ Whichever way you choose, the console shows:
 
 ```
 Loaded settings from ...application-local.properties
-Defect Tracker running at http://localhost:8080
+Software Defect Tracker running at http://localhost:8080
 ```
 
 Open **http://localhost:8080** in a browser.

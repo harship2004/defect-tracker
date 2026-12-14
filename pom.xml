@@ -9,7 +9,7 @@
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Defect Tracker and Analyzer</name>
+    <name>Software Defect Tracker and Analyzer</name>
     <description>Web-based defect tracker with JDBC/MySQL persistence and a defect analytics dashboard.</description>
 
     <properties>

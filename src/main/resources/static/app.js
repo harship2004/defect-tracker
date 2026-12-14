@@ -1,4 +1,4 @@
-// Defect Tracker & Analyzer - browser UI. Talks to the JSON API under /api.
+// Software Defect Tracker & Analyzer - browser UI. Talks to the JSON API under /api.
 
 const STATUSES = ['OPEN', 'IN_PROGRESS', 'RESOLVED', 'CLOSED', 'REOPENED'];
 const SEVERITIES = ['LOW', 'MEDIUM', 'HIGH', 'CRITICAL'];

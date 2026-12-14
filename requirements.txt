@@ -1,4 +1,4 @@
-# Defect Tracker and Analyzer - requirements
+# Software Defect Tracker and Analyzer - requirements
 #
 # This is a Java/Maven project, so nothing here is installed with pip.
 # Java libraries are declared in pom.xml and downloaded by Maven automatically.

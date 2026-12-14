@@ -47,7 +47,7 @@ public final class App {
         server.setExecutor(Executors.newFixedThreadPool(8));
         server.start();
 
-        System.out.println("Defect Tracker running at http://localhost:" + port);
+        System.out.println("Software Defect Tracker running at http://localhost:" + port);
     }
 
     private static void serveStatic(HttpExchange ex) throws IOException {
